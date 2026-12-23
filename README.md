@@ -83,3 +83,7 @@ If you installed with the plugin installer, update or remove it with:
 claude plugin update render-tracker@render-tracker
 claude plugin uninstall render-tracker@render-tracker
 ```
+
+## License
+
+[MIT](LICENSE)
