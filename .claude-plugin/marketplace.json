@@ -1,0 +1,11 @@
+{
+  "name": "render-tracker",
+  "owner": { "name": "SirMobyi" },
+  "plugins": [
+    {
+      "name": "render-tracker",
+      "source": "./",
+      "description": "A live progress bar above the message box for long renders"
+    }
+  ]
+}
