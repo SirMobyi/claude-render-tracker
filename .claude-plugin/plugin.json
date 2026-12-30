@@ -1,6 +1,6 @@
 {
   "name": "render-tracker",
-  "version": "0.1.1",
+  "version": "0.4.0",
   "description": "A live progress bar above the message box for long renders: frames done, speed, time left, and a warning when one stalls",
   "author": { "name": "SirMobyi" },
   "homepage": "https://github.com/SirMobyi/claude-render-tracker",
